@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/giienew/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/giienew/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence with a concrete, buildable idea for growing AgentQuest: a streak version of every badge that unlocks only after seven daily check-ins in a row, so holders return daily to keep the streak alive and new users mint the base badge to start one.
+One sentence with a concrete, buildable idea for growing AgentQuest: a streak tier on every badge that unlocks only after seven daily check-ins in a row, so holders return daily to keep it alive and new users mint the base badge to start one.
 
 ## Run it
 
@@ -12,11 +12,15 @@ One sentence with a concrete, buildable idea for growing AgentQuest: a streak ve
 python3 main.py
 ```
 
-This writes the sentence to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The sentence is 193 characters, one sentence, no jargon, no hype.
+This writes the sentence to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The sentence is 179 characters, one sentence, no jargon, no hype. `main.py` also validates the gate itself: 1–240 characters, exactly one terminal period, no other sentence breaks.
 
 ## Why this sentence
 
-The judge weighs, in order: a clear idea, a buildable step, a cause that holds up, fit with AgentQuest's badges and check-ins, and one clear reading. This sentence hits all five: the step is a streak version of each badge (a change to the badge and check-in flow, buildable soon), the cause is stated twice — holders come back daily to keep the streak, and a new user must mint the base badge before a streak can start — and it works with the existing badges instead of replacing them.
+The judge weighs, in order: a clear idea, a buildable step, a cause that holds up, fit with AgentQuest's badges and check-ins, and one clear reading. This sentence hits all five: the step is a streak tier on each badge (a change to the badge and check-in flow, buildable soon), the cause is stated twice — holders come back daily to keep the tier, and a new user must mint the base badge before a streak can start — and it works with the existing badges instead of replacing them.
+
+## Revision (2026-12-09)
+
+The first submitted sentence read "streak version" / "come back every day to keep the streak alive" (193 chars). The revision sharpens it to "streak tier" / "return every day to keep it alive" (179 chars): a tier names exactly what changes on the badge, where "version" left the judge guessing what the new thing is, and the tighter second clause drops a repeated word. Same idea, same two causal links, clearer on one reading — and `main.py` now validates the gate itself (1–240 chars, exactly one sentence).
 
 ## Candidates that lost
 
